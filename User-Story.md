@@ -6,4 +6,8 @@ Yizheng Wang's user story:
 
 Krisna's User Story **Card:** As a player, I want to have a Hit button, so I can get 1 more card to my hand.
 **Conversation:** The Hit button deal 1 unique card from the 52 cards deck. 
-**Confirmation:** When the hit button clicked, it deal 1 card face up. <br> 
+**Confirmation:** When the hit button clicked, it deal 1 card face up. <br> <br> 
+
+**Card:** As a player, I want to have a Hit button, so I can get 1 more card to my hand.
+**Conversation:** The Hit button deal 1 unique card from the 52 cards deck. 
+**Confirmation:** When the hit button clicked, it deal 1 card face up
