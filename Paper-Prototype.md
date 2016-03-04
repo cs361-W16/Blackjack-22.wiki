@@ -1,1 +1,1 @@
-![](https://drive.google.com/a/oregonstate.edu/file/d/0B5m_CJ0SzlPAWUNOQ0RRM1k4ckU/view?usp=sharing)
+![](https://drive.google.com/file/d/0B5m_CJ0SzlPAWUNOQ0RRM1k4ckU/view?usp=sharing)
