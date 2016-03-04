@@ -4,10 +4,11 @@ Yizheng Wang's user story:
      Confirmation:
  
 
-Krisna's User Story **Card:** As a player, I want to have a Hit button, so I can get 1 more card to my hand.
+Krisna's User Story <br> 
+**Card:** As a player, I want to have a Hit button, so I can get 1 more card to my hand.
 **Conversation:** The Hit button deal 1 unique card from the 52 cards deck. 
 **Confirmation:** When the hit button clicked, it deal 1 card face up. <br> <br> 
 
-**Card:** As a player, I want to have a Hit button, so I can get 1 more card to my hand.
-**Conversation:** The Hit button deal 1 unique card from the 52 cards deck. 
-**Confirmation:** When the hit button clicked, it deal 1 card face up
+**Card:** As a player, I want to start my game with initial hand both for player and dealer, so we can play blackjack properly. 
+**Conversation:** Starting the game will deal 2 unique card to the player and 2 unique card to the dealer from the 52 cards deck. 
+**Confirmation:** When starting the game, there will be 2 face up card for the player and 1 face up, 1 face down card for the dealer. 
