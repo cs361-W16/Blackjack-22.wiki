@@ -10,8 +10,8 @@ Krisna's User Story <br>
 **Confirmation:** When the hit button clicked, it deal 1 card face up. <br> <br> 
 
 Michael's User Story <br> 
-**Card:** As a player, I want to have a stay button, so I can withhold from playing for a turn.<br>
-**Conversation:** The stay button will end the turn without dealing or moving anything around.<br> 
+**Card:** As a player, I want to have a stay button, so I can withhold from being dealt any more cards.<br>
+**Conversation:** The stay button will end the turn without dealing or moving anything around, and it will be the dealer's turn.<br> 
 **Confirmation:** When the hit button clicked, the player's turn ends. <br> <br> 
 
 **Card:** As a player, I want to start my game with initial hand for player and dealer, so we can play blackjack properly. <br>
