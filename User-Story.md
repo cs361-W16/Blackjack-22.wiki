@@ -8,6 +8,10 @@ Michael's User Story <br>
 **Conversation:** The stay button will end the turn without dealing or moving anything around, and it will be the dealer's turn.<br> 
 **Confirmation:** When the hit button clicked, the player's turn ends. <br> <br> 
 
+**Card:** As a player, I want to be able to play the game up to a point where I win or lose against the dealer.<br>
+**Conversation:** Once a player reaches a point determined by the rules to where he/she will will or lose, the game will end.
+**Confirmation:**  There will be a popup saying if he/she won or lost.
+
 Krisna's User Story <br> 
 **Card:** As a player, I want to have a Hit button, so I can get 1 more card to my hand.<br>
 **Conversation:** The Hit button deal 1 unique card from the 52 cards deck.<br> 
